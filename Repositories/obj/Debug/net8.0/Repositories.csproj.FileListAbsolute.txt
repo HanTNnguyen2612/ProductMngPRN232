@@ -1,0 +1,34 @@
+E:\Learn Web API\ProductManagementASPNETCoreMVC\Repositories\bin\Debug\net8.0\Repositories.deps.json
+E:\Learn Web API\ProductManagementASPNETCoreMVC\Repositories\bin\Debug\net8.0\Repositories.dll
+E:\Learn Web API\ProductManagementASPNETCoreMVC\Repositories\bin\Debug\net8.0\Repositories.pdb
+E:\Learn Web API\ProductManagementASPNETCoreMVC\Repositories\bin\Debug\net8.0\BusinessObjects.dll
+E:\Learn Web API\ProductManagementASPNETCoreMVC\Repositories\bin\Debug\net8.0\DataAccessObjects.dll
+E:\Learn Web API\ProductManagementASPNETCoreMVC\Repositories\bin\Debug\net8.0\BusinessObjects.pdb
+E:\Learn Web API\ProductManagementASPNETCoreMVC\Repositories\bin\Debug\net8.0\DataAccessObjects.pdb
+E:\Learn Web API\ProductManagementASPNETCoreMVC\Repositories\obj\Debug\net8.0\Repositories.csproj.AssemblyReference.cache
+E:\Learn Web API\ProductManagementASPNETCoreMVC\Repositories\obj\Debug\net8.0\Repositories.GeneratedMSBuildEditorConfig.editorconfig
+E:\Learn Web API\ProductManagementASPNETCoreMVC\Repositories\obj\Debug\net8.0\Repositories.AssemblyInfoInputs.cache
+E:\Learn Web API\ProductManagementASPNETCoreMVC\Repositories\obj\Debug\net8.0\Repositories.AssemblyInfo.cs
+E:\Learn Web API\ProductManagementASPNETCoreMVC\Repositories\obj\Debug\net8.0\Repositories.csproj.CoreCompileInputs.cache
+E:\Learn Web API\ProductManagementASPNETCoreMVC\Repositories\obj\Debug\net8.0\Reposito.787EC4B2.Up2Date
+E:\Learn Web API\ProductManagementASPNETCoreMVC\Repositories\obj\Debug\net8.0\Repositories.dll
+E:\Learn Web API\ProductManagementASPNETCoreMVC\Repositories\obj\Debug\net8.0\refint\Repositories.dll
+E:\Learn Web API\ProductManagementASPNETCoreMVC\Repositories\obj\Debug\net8.0\Repositories.pdb
+E:\Learn Web API\ProductManagementASPNETCoreMVC\Repositories\obj\Debug\net8.0\ref\Repositories.dll
+E:\SE_Ky8\PRN232\ProductManagementASPNETCoreMVC\Repositories\bin\Debug\net8.0\Repositories.deps.json
+E:\SE_Ky8\PRN232\ProductManagementASPNETCoreMVC\Repositories\bin\Debug\net8.0\Repositories.dll
+E:\SE_Ky8\PRN232\ProductManagementASPNETCoreMVC\Repositories\bin\Debug\net8.0\Repositories.pdb
+E:\SE_Ky8\PRN232\ProductManagementASPNETCoreMVC\Repositories\bin\Debug\net8.0\BusinessObjects.dll
+E:\SE_Ky8\PRN232\ProductManagementASPNETCoreMVC\Repositories\bin\Debug\net8.0\DataAccessObjects.dll
+E:\SE_Ky8\PRN232\ProductManagementASPNETCoreMVC\Repositories\bin\Debug\net8.0\BusinessObjects.pdb
+E:\SE_Ky8\PRN232\ProductManagementASPNETCoreMVC\Repositories\bin\Debug\net8.0\DataAccessObjects.pdb
+E:\SE_Ky8\PRN232\ProductManagementASPNETCoreMVC\Repositories\obj\Debug\net8.0\Repositories.csproj.AssemblyReference.cache
+E:\SE_Ky8\PRN232\ProductManagementASPNETCoreMVC\Repositories\obj\Debug\net8.0\Repositories.GeneratedMSBuildEditorConfig.editorconfig
+E:\SE_Ky8\PRN232\ProductManagementASPNETCoreMVC\Repositories\obj\Debug\net8.0\Repositories.AssemblyInfoInputs.cache
+E:\SE_Ky8\PRN232\ProductManagementASPNETCoreMVC\Repositories\obj\Debug\net8.0\Repositories.AssemblyInfo.cs
+E:\SE_Ky8\PRN232\ProductManagementASPNETCoreMVC\Repositories\obj\Debug\net8.0\Repositories.csproj.CoreCompileInputs.cache
+E:\SE_Ky8\PRN232\ProductManagementASPNETCoreMVC\Repositories\obj\Debug\net8.0\Reposito.787EC4B2.Up2Date
+E:\SE_Ky8\PRN232\ProductManagementASPNETCoreMVC\Repositories\obj\Debug\net8.0\Repositories.dll
+E:\SE_Ky8\PRN232\ProductManagementASPNETCoreMVC\Repositories\obj\Debug\net8.0\refint\Repositories.dll
+E:\SE_Ky8\PRN232\ProductManagementASPNETCoreMVC\Repositories\obj\Debug\net8.0\Repositories.pdb
+E:\SE_Ky8\PRN232\ProductManagementASPNETCoreMVC\Repositories\obj\Debug\net8.0\ref\Repositories.dll

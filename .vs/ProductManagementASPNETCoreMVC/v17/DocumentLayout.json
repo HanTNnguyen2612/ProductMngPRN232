@@ -1,0 +1,226 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\SE_Ky8\\PRN232\\ProductManagementASPNETCoreMVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EC6CCE05-06B6-4D49-8477-882286FE7D72}|ProductWebAPI\\ProductWebAPI.csproj|e:\\se_ky8\\prn232\\productmanagementaspnetcoremvc\\productwebapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EC6CCE05-06B6-4D49-8477-882286FE7D72}|ProductWebAPI\\ProductWebAPI.csproj|solutionrelative:productwebapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC6CCE05-06B6-4D49-8477-882286FE7D72}|ProductWebAPI\\ProductWebAPI.csproj|e:\\se_ky8\\prn232\\productmanagementaspnetcoremvc\\productwebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC6CCE05-06B6-4D49-8477-882286FE7D72}|ProductWebAPI\\ProductWebAPI.csproj|solutionrelative:productwebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC6CCE05-06B6-4D49-8477-882286FE7D72}|ProductWebAPI\\ProductWebAPI.csproj|e:\\se_ky8\\prn232\\productmanagementaspnetcoremvc\\productwebapi\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC6CCE05-06B6-4D49-8477-882286FE7D72}|ProductWebAPI\\ProductWebAPI.csproj|solutionrelative:productwebapi\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC6CCE05-06B6-4D49-8477-882286FE7D72}|ProductWebAPI\\ProductWebAPI.csproj|e:\\se_ky8\\prn232\\productmanagementaspnetcoremvc\\productwebapi\\formatters\\csvoutputformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC6CCE05-06B6-4D49-8477-882286FE7D72}|ProductWebAPI\\ProductWebAPI.csproj|solutionrelative:productwebapi\\formatters\\csvoutputformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC6CCE05-06B6-4D49-8477-882286FE7D72}|ProductWebAPI\\ProductWebAPI.csproj|e:\\se_ky8\\prn232\\productmanagementaspnetcoremvc\\productwebapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC6CCE05-06B6-4D49-8477-882286FE7D72}|ProductWebAPI\\ProductWebAPI.csproj|solutionrelative:productwebapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC6CCE05-06B6-4D49-8477-882286FE7D72}|ProductWebAPI\\ProductWebAPI.csproj|e:\\se_ky8\\prn232\\productmanagementaspnetcoremvc\\productwebapi\\models\\dto\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC6CCE05-06B6-4D49-8477-882286FE7D72}|ProductWebAPI\\ProductWebAPI.csproj|solutionrelative:productwebapi\\models\\dto\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC6CCE05-06B6-4D49-8477-882286FE7D72}|ProductWebAPI\\ProductWebAPI.csproj|e:\\se_ky8\\prn232\\productmanagementaspnetcoremvc\\productwebapi\\models\\dto\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC6CCE05-06B6-4D49-8477-882286FE7D72}|ProductWebAPI\\ProductWebAPI.csproj|solutionrelative:productwebapi\\models\\dto\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 18,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:7:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:6:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c9c0ae26-aa77-11d2-b3f0-0000f87570ee}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:17:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\SE_Ky8\\PRN232\\ProductManagementASPNETCoreMVC\\ProductWebAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "ProductWebAPI\\appsettings.json",
+              "ToolTip": "E:\\SE_Ky8\\PRN232\\ProductManagementASPNETCoreMVC\\ProductWebAPI\\appsettings.json",
+              "RelativeToolTip": "ProductWebAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-18T06:16:30.97Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CategoryDto.cs",
+              "DocumentMoniker": "E:\\SE_Ky8\\PRN232\\ProductManagementASPNETCoreMVC\\ProductWebAPI\\Models\\DTO\\CategoryDto.cs",
+              "RelativeDocumentMoniker": "ProductWebAPI\\Models\\DTO\\CategoryDto.cs",
+              "ToolTip": "E:\\SE_Ky8\\PRN232\\ProductManagementASPNETCoreMVC\\ProductWebAPI\\Models\\DTO\\CategoryDto.cs",
+              "RelativeToolTip": "ProductWebAPI\\Models\\DTO\\CategoryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T04:04:07.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "E:\\SE_Ky8\\PRN232\\ProductManagementASPNETCoreMVC\\ProductWebAPI\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "ProductWebAPI\\Controllers\\ProductsController.cs",
+              "ToolTip": "E:\\SE_Ky8\\PRN232\\ProductManagementASPNETCoreMVC\\ProductWebAPI\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "ProductWebAPI\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAcwCYAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T03:58:04.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductDto.cs",
+              "DocumentMoniker": "E:\\SE_Ky8\\PRN232\\ProductManagementASPNETCoreMVC\\ProductWebAPI\\Models\\DTO\\ProductDto.cs",
+              "RelativeDocumentMoniker": "ProductWebAPI\\Models\\DTO\\ProductDto.cs",
+              "ToolTip": "E:\\SE_Ky8\\PRN232\\ProductManagementASPNETCoreMVC\\ProductWebAPI\\Models\\DTO\\ProductDto.cs",
+              "RelativeToolTip": "ProductWebAPI\\Models\\DTO\\ProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T03:57:55.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CsvOutputFormatter.cs",
+              "DocumentMoniker": "E:\\SE_Ky8\\PRN232\\ProductManagementASPNETCoreMVC\\ProductWebAPI\\Formatters\\CsvOutputFormatter.cs",
+              "RelativeDocumentMoniker": "ProductWebAPI\\Formatters\\CsvOutputFormatter.cs",
+              "ToolTip": "E:\\SE_Ky8\\PRN232\\ProductManagementASPNETCoreMVC\\ProductWebAPI\\Formatters\\CsvOutputFormatter.cs",
+              "RelativeToolTip": "ProductWebAPI\\Formatters\\CsvOutputFormatter.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwCYAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T03:57:40.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\SE_Ky8\\PRN232\\ProductManagementASPNETCoreMVC\\ProductWebAPI\\Program.cs",
+              "RelativeDocumentMoniker": "ProductWebAPI\\Program.cs",
+              "ToolTip": "E:\\SE_Ky8\\PRN232\\ProductManagementASPNETCoreMVC\\ProductWebAPI\\Program.cs",
+              "RelativeToolTip": "ProductWebAPI\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABwAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T03:53:30.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "E:\\SE_Ky8\\PRN232\\ProductManagementASPNETCoreMVC\\ProductWebAPI\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "ProductWebAPI\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "E:\\SE_Ky8\\PRN232\\ProductManagementASPNETCoreMVC\\ProductWebAPI\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "ProductWebAPI\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T04:15:04.717Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 255,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

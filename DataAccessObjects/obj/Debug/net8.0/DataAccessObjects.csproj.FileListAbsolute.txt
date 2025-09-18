@@ -1,0 +1,30 @@
+E:\Learn Web API\ProductManagementASPNETCoreMVC\DataAccessObjects\bin\Debug\net8.0\DataAccessObjects.deps.json
+E:\Learn Web API\ProductManagementASPNETCoreMVC\DataAccessObjects\bin\Debug\net8.0\DataAccessObjects.dll
+E:\Learn Web API\ProductManagementASPNETCoreMVC\DataAccessObjects\bin\Debug\net8.0\DataAccessObjects.pdb
+E:\Learn Web API\ProductManagementASPNETCoreMVC\DataAccessObjects\bin\Debug\net8.0\BusinessObjects.dll
+E:\Learn Web API\ProductManagementASPNETCoreMVC\DataAccessObjects\bin\Debug\net8.0\BusinessObjects.pdb
+E:\Learn Web API\ProductManagementASPNETCoreMVC\DataAccessObjects\obj\Debug\net8.0\DataAccessObjects.csproj.AssemblyReference.cache
+E:\Learn Web API\ProductManagementASPNETCoreMVC\DataAccessObjects\obj\Debug\net8.0\DataAccessObjects.GeneratedMSBuildEditorConfig.editorconfig
+E:\Learn Web API\ProductManagementASPNETCoreMVC\DataAccessObjects\obj\Debug\net8.0\DataAccessObjects.AssemblyInfoInputs.cache
+E:\Learn Web API\ProductManagementASPNETCoreMVC\DataAccessObjects\obj\Debug\net8.0\DataAccessObjects.AssemblyInfo.cs
+E:\Learn Web API\ProductManagementASPNETCoreMVC\DataAccessObjects\obj\Debug\net8.0\DataAccessObjects.csproj.CoreCompileInputs.cache
+E:\Learn Web API\ProductManagementASPNETCoreMVC\DataAccessObjects\obj\Debug\net8.0\DataAcce.79975846.Up2Date
+E:\Learn Web API\ProductManagementASPNETCoreMVC\DataAccessObjects\obj\Debug\net8.0\DataAccessObjects.dll
+E:\Learn Web API\ProductManagementASPNETCoreMVC\DataAccessObjects\obj\Debug\net8.0\refint\DataAccessObjects.dll
+E:\Learn Web API\ProductManagementASPNETCoreMVC\DataAccessObjects\obj\Debug\net8.0\DataAccessObjects.pdb
+E:\Learn Web API\ProductManagementASPNETCoreMVC\DataAccessObjects\obj\Debug\net8.0\ref\DataAccessObjects.dll
+E:\SE_Ky8\PRN232\ProductManagementASPNETCoreMVC\DataAccessObjects\bin\Debug\net8.0\DataAccessObjects.deps.json
+E:\SE_Ky8\PRN232\ProductManagementASPNETCoreMVC\DataAccessObjects\bin\Debug\net8.0\DataAccessObjects.dll
+E:\SE_Ky8\PRN232\ProductManagementASPNETCoreMVC\DataAccessObjects\bin\Debug\net8.0\DataAccessObjects.pdb
+E:\SE_Ky8\PRN232\ProductManagementASPNETCoreMVC\DataAccessObjects\bin\Debug\net8.0\BusinessObjects.dll
+E:\SE_Ky8\PRN232\ProductManagementASPNETCoreMVC\DataAccessObjects\bin\Debug\net8.0\BusinessObjects.pdb
+E:\SE_Ky8\PRN232\ProductManagementASPNETCoreMVC\DataAccessObjects\obj\Debug\net8.0\DataAccessObjects.csproj.AssemblyReference.cache
+E:\SE_Ky8\PRN232\ProductManagementASPNETCoreMVC\DataAccessObjects\obj\Debug\net8.0\DataAccessObjects.GeneratedMSBuildEditorConfig.editorconfig
+E:\SE_Ky8\PRN232\ProductManagementASPNETCoreMVC\DataAccessObjects\obj\Debug\net8.0\DataAccessObjects.AssemblyInfoInputs.cache
+E:\SE_Ky8\PRN232\ProductManagementASPNETCoreMVC\DataAccessObjects\obj\Debug\net8.0\DataAccessObjects.AssemblyInfo.cs
+E:\SE_Ky8\PRN232\ProductManagementASPNETCoreMVC\DataAccessObjects\obj\Debug\net8.0\DataAccessObjects.csproj.CoreCompileInputs.cache
+E:\SE_Ky8\PRN232\ProductManagementASPNETCoreMVC\DataAccessObjects\obj\Debug\net8.0\DataAcce.79975846.Up2Date
+E:\SE_Ky8\PRN232\ProductManagementASPNETCoreMVC\DataAccessObjects\obj\Debug\net8.0\DataAccessObjects.dll
+E:\SE_Ky8\PRN232\ProductManagementASPNETCoreMVC\DataAccessObjects\obj\Debug\net8.0\refint\DataAccessObjects.dll
+E:\SE_Ky8\PRN232\ProductManagementASPNETCoreMVC\DataAccessObjects\obj\Debug\net8.0\DataAccessObjects.pdb
+E:\SE_Ky8\PRN232\ProductManagementASPNETCoreMVC\DataAccessObjects\obj\Debug\net8.0\ref\DataAccessObjects.dll
